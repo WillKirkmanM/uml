@@ -1,0 +1,8 @@
+[package]
+name = "UML"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+raqote = "0.8.5"
+resvg = "0.45.1"
